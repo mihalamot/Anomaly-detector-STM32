@@ -6,7 +6,7 @@ Reads accelerometer data from an MPU-6050 and classifies machine behaviour as NO
 - MPU-6050 
 - SSD1306 OLED
 ## Concepts
-- I2C communication (MPU-6050)
+- I2C communication (MPU-6050, SSD1306)
 - UART data streaming for dataset acquisition
 - NanoEdge AI Studio (anomaly detection)
 - Hardware timers and timer interrupts (for precise sensor sampling)
