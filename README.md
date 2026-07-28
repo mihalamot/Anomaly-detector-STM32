@@ -3,7 +3,8 @@ Embedded vibration anomaly detector on STM32 Nucleo F446RE. Machine behaviour an
 Reads accelerometer data from an MPU-6050 and classifies machine behaviour as NORMAL or ANOMALY in real time.
 ## Hardware
 - STM32 Nucleo F446RE
-- MPU-6050 accelerometer/gyroscope
+- MPU-6050 
+- SSD1306 OLED
 ## Concepts
 - I2C communication (MPU-6050)
 - UART data streaming for dataset acquisition
