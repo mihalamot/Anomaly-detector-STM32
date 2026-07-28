@@ -6,7 +6,7 @@ Reads accelerometer data from an MPU-6050 and classifies machine behaviour as NO
 - MPU-6050 accelerometer/gyroscope
 ## Concepts
 - I2C communication (MPU-6050)
-- UART data streaming for dataset acquisitionq2
+- UART data streaming for dataset acquisition
 - NanoEdge AI Studio (anomaly detection)
 - Hardware timers and timer interrupts (for precise sensor sampling)
 ## Third party
